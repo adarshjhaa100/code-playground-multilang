@@ -15,6 +15,7 @@ enum RowType {
 };
 
 enum IndexDSType {
+    // Type of indexing for db tables
     BTREE,
     HASHMAP,
 };
